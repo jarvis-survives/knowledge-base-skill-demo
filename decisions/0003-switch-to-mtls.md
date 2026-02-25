@@ -1,7 +1,7 @@
 ---
 title: "ADR 0003: Adopt mTLS for Internal Services"
 id: adr-0003-switch-to-mtls
-author: "Jarvis"
+author: "Agent"
 date: 2026-02-25
 status: review
 tags: [security, infra, proposal]

@@ -1,7 +1,7 @@
 ---
 title: "ADR 0002: JWT for API Authentication"
 id: adr-0002-jwt-for-api-auth
-author: "Jarvis"
+author: "Agent"
 date: 2026-02-25
 status: archived
 tags: [security, backend, api]

@@ -1,7 +1,7 @@
 ---
 title: "API Security Hardening"
 id: project-api-security-hardening
-author: "Jarvis"
+author: "Agent"
 date: 2026-02-25
 status: draft
 tags: [security, backend, project]

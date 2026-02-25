@@ -1,7 +1,7 @@
 ---
 title: "ADR 0001: Use Redis for Rate Limiting"
 id: adr-0001-use-redis-for-rate-limiting
-author: "Jarvis"
+author: "Agent"
 date: 2026-02-25
 status: accepted
 tags: [security, infra, backend]

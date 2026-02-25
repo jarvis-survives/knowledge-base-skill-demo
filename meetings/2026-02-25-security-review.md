@@ -1,7 +1,7 @@
 ---
 title: "Meeting: Security Review Q1"
 id: meeting-2026-02-25-security-review
-author: "Jarvis"
+author: "Agent"
 date: 2026-02-25
 status: accepted
 tags: [security, review]
@@ -10,7 +10,7 @@ tags: [security, review]
 # Meeting: Security Review Q1
 
 **Date:** 2026-02-25  
-**Attendees:** Jarvis, Roman, Team
+**Attendees:** Alice, Bob, Team
 
 ## Agenda
 
