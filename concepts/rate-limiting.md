@@ -36,6 +36,14 @@ Special case: rate limit failed authentication attempts to prevent brute-force a
 - Exempt localhost/loopback connections
 - Use timing-safe comparison for tokens
 
+### WebSocket Rate Limiting
+
+WebSocket connections require different treatment than HTTP:
+- Can't use traditional request-based counting (connection is persistent)
+- Rate limit on **messages per connection** instead
+- Apply at connection establishment (auth phase) AND during active session
+- Consider frame size limits to prevent memory abuse
+
 ## Related
 
 - [Authentication Concepts](authentication.md)
