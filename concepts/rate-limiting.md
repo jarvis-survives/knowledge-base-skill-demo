@@ -48,3 +48,10 @@ WebSocket connections require different treatment than HTTP:
 
 - [Authentication Concepts](authentication.md)
 - [ADR 0001: Use Redis for Rate Limiting](../decisions/0001-use-redis-for-rate-limiting.md)
+
+### Performance Benchmarks
+
+- Redis sliding window: ~0.2ms per check
+- In-memory token bucket: ~0.01ms per check
+- Nginx limit_req: ~0.05ms per check
+- Recommendation: Redis for distributed, in-memory for single-instance
