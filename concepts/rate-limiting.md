@@ -55,3 +55,10 @@ WebSocket connections require different treatment than HTTP:
 - In-memory token bucket: ~0.01ms per check
 - Nginx limit_req: ~0.05ms per check
 - Recommendation: Redis for distributed, in-memory for single-instance
+
+### Monitoring & Alerting
+
+- Track 429 response rates per endpoint
+- Alert when rate limit hits exceed 10% of total traffic
+- Dashboard: Grafana with Redis metrics
+- Log all rate-limited requests with client IP and path
