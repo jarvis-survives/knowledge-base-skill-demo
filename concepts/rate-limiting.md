@@ -48,3 +48,10 @@ WebSocket connections require different treatment than HTTP:
 
 - [Authentication Concepts](authentication.md)
 - [ADR 0001: Use Redis for Rate Limiting](../decisions/0001-use-redis-for-rate-limiting.md)
+
+### Monitoring & Alerting
+
+- Track 429 response rates per endpoint
+- Alert when rate limit hits exceed 10% of total traffic
+- Dashboard: Grafana with Redis metrics
+- Log all rate-limited requests with client IP and path
