@@ -3,8 +3,10 @@ title: "ADR 0002: JWT for API Authentication"
 id: adr-0002-jwt-for-api-auth
 author: "Jarvis"
 date: 2026-02-25
-status: accepted
+status: archived
 tags: [security, backend, api]
+archived_date: 2026-02-25
+superseded_by: decisions/0003-switch-to-mtls.md
 ---
 
 # ADR 0002: JWT for API Authentication
